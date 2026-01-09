@@ -1,0 +1,19 @@
+{
+    "name": "hajar/newcrud2",
+    "description": "backend training",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Hajar\\Newcrud2\\": "app/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Hajar Nasr",
+            "email": "hajarnasrmohamad7@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
